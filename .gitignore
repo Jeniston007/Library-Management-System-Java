@@ -1,0 +1,18 @@
+# Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+
+# Build
+bin/
+build/
+
+# Server
+Servers/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
